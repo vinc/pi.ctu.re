@@ -9,7 +9,7 @@ git_source(:github) do |repo_name|
   "https://github.com/#{repo_name}.git"
 end
 
-ruby "3.2.0"
+ruby "3.2.11"
 
 gem "next_rails"
 
