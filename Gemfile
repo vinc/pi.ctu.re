@@ -13,14 +13,14 @@ ruby "3.2.0"
 
 gem "next_rails"
 
-gem "rails", "~> 7.0.4.2"
+gem "rails", "~> 7.0.4", ">= 7.0.4.2"
 gem "rails-i18n", "~> 7.0"
 
 gem "bootsnap", ">= 1.1.0", require: false
 gem "jbuilder", "~> 2.5"
 gem "jquery-rails"
 gem "pg", ">= 0.18", "< 2.0"
-gem "puma", "~> 6.1"
+gem "puma", "~> 7.2"
 #gem "redis", "~> 5.0"
 gem "sassc-rails", "~> 2.1"
 gem "turbolinks", "~> 5"
@@ -61,7 +61,7 @@ group :test do
 end
 
 gem "acts_as_votable", "~> 0.14.0"
-gem "bootstrap", "~> 4.1.0"
+gem "bootstrap", "~> 4.6"
 gem "carrierwave", "~> 1.3.1"
 gem "carrierwave-bombshelter"
 gem "carrierwave-postgresql", "0.3.0"
@@ -81,3 +81,6 @@ gem "rails-timeago", "~> 2.20.0"
 gem "redcarpet"
 gem "responders"
 gem "stripe", "~> 7.1"
+
+# json 3 drops quirks_mode, still used by Rails 7.0
+gem "json", "~> 2.21"
